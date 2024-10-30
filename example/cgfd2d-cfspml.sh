@@ -6,7 +6,7 @@ set -e
 date
 
 #-- program related dir
-EXEC_WAVE=`pwd`/../main_curv_col_2d
+EXEC_WAVE=`pwd`/../main
 echo "EXEC_WAVE=$EXEC_WAVE"
 
 #-- input dir
@@ -35,7 +35,7 @@ mkdir -p $MEDIA_DIR
 #-- total x grid points
 NX=801
 #-- total z grid points
-NZ=401
+NZ=801
 #----------------------------------------------------------------------
 #-- create main conf
 #----------------------------------------------------------------------
@@ -44,9 +44,9 @@ cat << ieof > $PAR_FILE
   "number_of_total_grid_points_x" : ${NX},
   "number_of_total_grid_points_z" : ${NZ},
 
-  "#size_of_time_step" : 0.00005,
-  "#number_of_time_steps" : 9999,
-  "time_window_length" : 0.5,
+  "size_of_time_step" : 0.01,
+  "number_of_time_steps" : 3000,
+  "#time_window_length" : 0.5,
   "check_stability" : 1,
 
   "boundary_x_left" : {
@@ -80,8 +80,8 @@ cat << ieof > $PAR_FILE
   "grid_generation_method" : {
       "#import" : "$INPUTDIR/grid2",
       "cartesian" : {
-         "origin"  : [0.0, -400.0 ],
-         "inteval" : [ 1, 1 ]
+         "origin"  : [0.0, 0.0 ],
+         "inteval" : [ 100, 100 ]
       }
   },
   "is_export_grid" : 1,

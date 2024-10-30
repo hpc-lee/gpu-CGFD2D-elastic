@@ -4,8 +4,8 @@ clc;
 addmypath;
 % -------------------------- parameters input -------------------------- %
 % file and path name
-parfnm='../project1/test.json';
-output_dir='../project1/output';
+parfnm='../project/test.json';
+output_dir='../project/output';
 
 % which line to plot (start from index '1')
 lineid=1;
@@ -22,7 +22,8 @@ flag_print=0;
 % ---------------------------------------------------------------------- %
 
 % read parameter file
-par=loadjson(parfnm);
+jsontext=fileread(parfnm);
+par=jsondecode(jsontext);
 
 fileID = fopen(par.in_source_file);
 lineprefix = fgetl(fileID);
@@ -35,8 +36,8 @@ while(lineprefix(1) == "#")
 end
 
 % line name and receiver number
-linenm=par.receiver_line{lineid}.name;
-nrec=par.receiver_line{lineid}.grid_index_count;
+linenm=par.receiver_line(lineid).name;
+nrec=par.receiver_line(lineid).grid_index_count;
 
 % load data
 for irec=0:nrec-1

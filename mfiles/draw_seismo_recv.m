@@ -4,8 +4,8 @@ clc;
 addmypath;
 % -------------------------- parameters input -------------------------- %
 % file and path name
-parfnm='../project1/test.json';
-output_dir='../project1/output';
+parfnm='../project/test.json';
+output_dir='../project/output';
 
 % which variable to plot
 varnm='Vx';
@@ -19,7 +19,8 @@ flag_print=0;
 % ---------------------------------------------------------------------- %
 
 % read parameter file
-par=loadjson(parfnm);
+jsontext=fileread(parfnm);
+par=jsondecode(jsontext);
 
 fileID = fopen(par.in_source_file);
 recvprefix = fgetl(fileID);
@@ -30,8 +31,6 @@ while(recvprefix(1) == "#")
     end
 end
 fclose(fileID);
-
-
 
 fileID = fopen(par.in_station_file);
 %first line is number recv or station
