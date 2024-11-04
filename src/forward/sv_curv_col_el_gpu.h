@@ -20,8 +20,7 @@ sv_curv_col_el_rhs_timg_z2_gpu(
              int ni1, int ni, int nk1, int nk2,
              size_t siz_iz,
              int fdx_len, int * fdx_indx, float * fdx_coef,
-             int fdz_len, int * fdz_indx, float * fdz_coef,
-             const int verbose);
+             int fdz_len, int * fdz_indx, float * fdz_coef);
 
 __global__ void
 sv_curv_col_el_rhs_src_gpu(
@@ -29,8 +28,7 @@ sv_curv_col_el_rhs_src_gpu(
              float * hTxx, float * hTzz,
              float * hTxz, 
              float * jac3d, float * slw3d,
-             src_t src, // short nation for reference member
-             const int verbose);
+             src_t src);
 
 int
 sv_curv_graves_Qs(float *w, int ncmp, float dt, gd_t *gd, md_t *md);

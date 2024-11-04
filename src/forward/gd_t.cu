@@ -877,6 +877,7 @@ gd_curv_coord_to_local_indx(gd_t *gd,
           min_dist_i = i;
           min_dist_k = k;
         }
+
       }
   }
 
@@ -1178,8 +1179,7 @@ gd_indx_set(gd_t *const gd,
             const int number_of_total_grid_points_x,
             const int number_of_total_grid_points_z,
             const int fdx_nghosts,
-            const int fdz_nghosts,
-            const int verbose)
+            const int fdz_nghosts)
 {
   int ierr = 0;
 

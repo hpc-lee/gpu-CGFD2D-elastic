@@ -27,8 +27,7 @@ sv_curv_col_el_rhs_timg_z2_gpu(
                     int ni1, int ni, int nk1, int nk2,
                     size_t siz_iz, 
                     int fdx_len, int * lfdx_indx, float * lfdx_coef,
-                    int fdz_len, int * lfdz_indx, float * lfdz_coef,
-                    const int verbose)
+                    int fdz_len, int * lfdz_indx, float * lfdz_coef)
 {
   // loop var for fd
   int n_fd; // loop var for fd
@@ -156,8 +155,7 @@ sv_curv_col_el_rhs_src_gpu(
             float * hTxx, float * hTzz,
             float * hTxz, 
             float * jac3d, float * slw3d,
-            src_t src, 
-            const int verbose)
+            src_t src) 
 {
   // for easy coding and efficiency
   int max_ext = src.max_ext;

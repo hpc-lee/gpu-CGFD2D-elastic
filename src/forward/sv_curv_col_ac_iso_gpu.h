@@ -27,8 +27,7 @@ sv_curv_col_ac_iso_onestage(
             // include different order/stentil
             int num_of_fdx_op, fd_op_t *fdx_op,
             int num_of_fdz_op, fd_op_t *fdz_op,
-            int fdz_max_len, 
-            const int verbose);
+            int fdz_max_len); 
 
 __global__ void
 sv_curv_col_ac_iso_rhs_inner_gpu(
@@ -42,15 +41,13 @@ sv_curv_col_ac_iso_rhs_inner_gpu(
               int ni1, int ni, int nk1, int nk,
               size_t siz_iz,
               int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
-              int fdz_len, size_t * lfdz_shift, float * lfdz_coef,
-              const int verbose);
+              int fdz_len, size_t * lfdz_shift, float * lfdz_coef);
 
 __global__ void
 sv_curv_col_ac_iso_rhs_timg_z2_gpu(
                float *  P,
                int ni1, int ni, int nk1, int nk, int nz,
-               size_t siz_iz,
-               const int verbose);
+               size_t siz_iz);
 
 __global__ void
 sv_curv_col_ac_iso_rhs_vlow_z2_gpu(
@@ -63,8 +60,7 @@ sv_curv_col_ac_iso_rhs_vlow_z2_gpu(
                size_t siz_iz, 
                int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
                int num_of_fdz_op, int fdz_max_len, int * fdz_len,
-               float *lfdz_coef_all, size_t *lfdz_shift_all,
-               const int verbose);
+               float *lfdz_coef_all, size_t *lfdz_shift_all);
 
 int
 sv_curv_col_ac_iso_rhs_cfspml(
@@ -78,8 +74,8 @@ sv_curv_col_ac_iso_rhs_cfspml(
                int nk2, size_t siz_iz,
                int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
                int fdz_len, size_t * lfdz_shift, float * lfdz_coef,
-               bdry_t bdry_d,
-               const int verbose);
+               bdry_t bdry_d);
+
 __global__ void
 sv_curv_col_ac_iso_rhs_cfspml_gpu(int idim, int iside,
                                   float * Vx,    float * Vz,
@@ -92,14 +88,13 @@ sv_curv_col_ac_iso_rhs_cfspml_gpu(int idim, int iside,
                                   int nk2, size_t siz_iz,
                                   int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
                                   int fdz_len, size_t * lfdz_shift, float * lfdz_coef,
-                                  bdry_t bdry_d, const int verbose);
+                                  bdry_t bdry_d);
 
 __global__ void
 sv_curv_col_ac_iso_rhs_src_gpu(
              float * hVx , float * hVz ,
              float * hP, 
              float * jac3d, float * slw3d,
-             src_t src_d, // short nation for reference member
-             const int verbose);
+             src_t src_d);
 
 #endif

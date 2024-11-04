@@ -27,8 +27,7 @@ sv_curv_col_el_aniso_onestage(
                // include different order/stentil
                int num_of_fdx_op, fd_op_t *fdx_op,
                int num_of_fdz_op, fd_op_t *fdz_op,
-               int fdz_max_len, 
-               const int verbose);
+               int fdz_max_len);
 
 __global__ void
 sv_curv_col_el_aniso_rhs_inner_gpu(
@@ -47,8 +46,7 @@ sv_curv_col_el_aniso_rhs_inner_gpu(
                 int ni1, int ni, int nk1, int nk,
                 size_t siz_iz,
                 int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
-                int fdz_len, size_t * lfdz_shift, float * lfdz_coef,
-                const int verbose);
+                int fdz_len, size_t * lfdz_shift, float * lfdz_coef);
 
 __global__ void
 sv_curv_col_el_aniso_rhs_vlow_z2_gpu(
@@ -62,12 +60,11 @@ sv_curv_col_el_aniso_rhs_vlow_z2_gpu(
                 float * c35d, float * c55d,
                 float * slw3d,
                 float * vecVx2Vz,
-               int ni1, int ni, int nk1, int nk,
-               size_t siz_iz, 
-               int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
-               int num_of_fdz_op, int fdz_max_len, int * fdz_len,
-               float *lfdz_coef_all, size_t *lfdz_shift_all,
-                const int verbose);
+                int ni1, int ni, int nk1, int nk,
+                size_t siz_iz, 
+                int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
+                int num_of_fdz_op, int fdz_max_len, int * fdz_len,
+                float *lfdz_coef_all, size_t *lfdz_shift_all);
 
 int
 sv_curv_col_el_aniso_rhs_cfspml(
@@ -86,8 +83,7 @@ sv_curv_col_el_aniso_rhs_cfspml(
                int nk2, size_t siz_iz,
                int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
                int fdz_len, size_t * lfdz_shift, float * lfdz_coef,
-               bdry_t bdry_d,
-               const int verbose);
+               bdry_t bdry_d);
 
 __global__ void
 sv_curv_col_el_iso_rhs_cfspml_gpu(int idim, int iside,
@@ -106,13 +102,12 @@ sv_curv_col_el_iso_rhs_cfspml_gpu(int idim, int iside,
                                   int nk2, size_t siz_iz,
                                   int fdx_len, size_t * lfdx_shift, float * lfdx_coef,
                                   int fdz_len, size_t * lfdz_shift, float * lfdz_coef,
-                                  bdry_t bdry_d, const int verbose);
+                                  bdry_t bdry_d);
 
 __global__ void
 sv_curv_col_el_aniso_dvh2dvz_gpu(gd_t        gd_d,
                                  gdcurv_metric_t metric_d,
                                  md_t       md_d,
-                                 bdry_t     bdry_d,
-                                 const int verbose);
+                                 bdry_t     bdry_d);
 
 #endif
