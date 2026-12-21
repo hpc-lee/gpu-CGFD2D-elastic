@@ -1,6 +1,6 @@
-# GPU Baseline vs CPU Baseline Numerical Comparison
+# GPU Outputs vs Reference Solution Numerical Comparison
 
-- Generated: 2026-12-20 16:17:17 UTC
+- Generated: 2026-12-21 02:17:34 UTC
 - Reference root: `/data/lihl/code/CGFD2D-elastic/benchmark/output`
 - Candidate root: `benchmark/gpu_baseline`
 - Precision: FP32 single precision end-to-end
@@ -22,6 +22,99 @@
 | b07_cart_cfspml_analytic_layer_media | 26 | 6.255537e-01 | 2.866584e-01 | PASS | FAIL |
 | b08_cart_cfspml_analytic_grid_media | 26 | 6.255537e-01 | 2.866584e-01 | PASS | FAIL |
 | b09_import_ablexp_discrete_layer_media | 26 | 2.114439e-01 | 1.993355e-01 | PASS | FAIL |
+| p2_acoustic_code_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_code_loc_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_code_loc_ablexp_discrete_force | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_code_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_code_loc_cfspml_analytic_force | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_code_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_grid_ari_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_grid_ari_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_grid_har_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_grid_har_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_grid_loc_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_grid_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_import_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_import_loc_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_import_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_import_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_layer_ari_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_layer_ari_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_layer_har_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_layer_har_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_layer_loc_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_acoustic_layer_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_code_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_code_loc_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_code_loc_ablexp_discrete_force | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_code_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_code_loc_cfspml_analytic_force | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_code_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_cij_ari_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_cij_har_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_cij_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_iso_ari_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_iso_har_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_iso_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_iso_tti_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_tti_bond_ari_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_tti_bond_har_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_tti_bond_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_tti_thomsen_ari_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_tti_thomsen_har_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_tti_thomsen_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_vti_ari_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_vti_har_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_grid_vti_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_import_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_import_loc_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_import_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_import_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_cij_ari_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_cij_har_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_cij_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_iso_ari_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_iso_har_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_iso_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_iso_tti_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_tti_bond_ari_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_tti_bond_har_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_tti_bond_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_tti_thomsen_ari_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_tti_thomsen_har_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_tti_thomsen_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_vti_ari_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_vti_har_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_vti_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_aniso_layer_vti_tti_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_code_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_code_loc_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_code_loc_ablexp_discrete_force | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_code_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_code_loc_cfspml_analytic_force | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_code_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_cij_ari_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_cij_har_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_cij_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_prem_ari_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_prem_har_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_prem_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_thomsen_ari_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_thomsen_har_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_grid_thomsen_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_import_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_import_loc_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_import_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_import_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_cij_ari_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_cij_har_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_cij_loc_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_prem_ari_cfspml_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_prem_har_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_prem_loc_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_thomsen_ari_ablexp_discrete | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_thomsen_har_cfspml_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
+| p2_vti_layer_thomsen_loc_ablexp_analytic | 0 | 0.000000e+00 | 0.000000e+00 | FAIL | FAIL |
 
 ## b01_cart_cfspml_analytic_code
 
@@ -346,4 +439,934 @@ Candidate: `benchmark/gpu_baseline/b09_import_ablexp_discrete_layer_media`
 | SAC line: Tzz | 1.480861e-01 | 1.664671e-01 | FAIL (>1e-4) |
 | SAC line: Vx | 1.785147e-01 | 1.762116e-01 | FAIL (>1e-4) |
 | SAC line: Vz | 1.914215e-01 | 1.747682e-01 | FAIL (>1e-4) |
+
+## p2_acoustic_code_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_code_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_code_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_code_loc_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_code_loc_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_code_loc_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_code_loc_ablexp_discrete_force
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_code_loc_ablexp_discrete_force`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_code_loc_ablexp_discrete_force`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2fd.line_x_1.no0.P.sac', 'event_p2fd.line_x_1.no0.Vx.sac', 'event_p2fd.line_x_1.no0.Vz.sac', 'event_p2fd.line_x_1.no1.P.sac', 'event_p2fd.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_code_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_code_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_code_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_code_loc_cfspml_analytic_force
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_code_loc_cfspml_analytic_force`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_code_loc_cfspml_analytic_force`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2f.line_x_1.no0.P.sac', 'event_p2f.line_x_1.no0.Vx.sac', 'event_p2f.line_x_1.no0.Vz.sac', 'event_p2f.line_x_1.no1.P.sac', 'event_p2f.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_code_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_code_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_code_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_grid_ari_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_grid_ari_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_grid_ari_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_grid_ari_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_grid_ari_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_grid_ari_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_grid_har_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_grid_har_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_grid_har_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_grid_har_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_grid_har_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_grid_har_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_grid_loc_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_grid_loc_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_grid_loc_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_grid_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_grid_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_grid_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_import_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_import_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_import_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_import_loc_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_import_loc_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_import_loc_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_import_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_import_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_import_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_import_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_import_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_import_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_layer_ari_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_layer_ari_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_layer_ari_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_layer_ari_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_layer_ari_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_layer_ari_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_layer_har_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_layer_har_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_layer_har_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_layer_har_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_layer_har_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_layer_har_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_layer_loc_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_layer_loc_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_layer_loc_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.P.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac', 'event_p2d.line_x_1.no1.P.sac', 'event_p2d.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_acoustic_layer_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_acoustic_layer_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_acoustic_layer_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.P.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac', 'event_p2.line_x_1.no1.P.sac', 'event_p2.line_x_1.no1.Vx.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_code_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_code_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_code_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_code_loc_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_code_loc_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_code_loc_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_code_loc_ablexp_discrete_force
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_code_loc_ablexp_discrete_force`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_code_loc_ablexp_discrete_force`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2fd.line_x_1.no0.Txx.sac', 'event_p2fd.line_x_1.no0.Txz.sac', 'event_p2fd.line_x_1.no0.Tzz.sac', 'event_p2fd.line_x_1.no0.Vx.sac', 'event_p2fd.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_code_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_code_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_code_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_code_loc_cfspml_analytic_force
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_code_loc_cfspml_analytic_force`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_code_loc_cfspml_analytic_force`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2f.line_x_1.no0.Txx.sac', 'event_p2f.line_x_1.no0.Txz.sac', 'event_p2f.line_x_1.no0.Tzz.sac', 'event_p2f.line_x_1.no0.Vx.sac', 'event_p2f.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_code_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_code_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_code_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_cij_ari_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_cij_ari_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_cij_ari_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_cij_har_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_cij_har_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_cij_har_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_cij_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_cij_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_cij_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_iso_ari_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_iso_ari_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_iso_ari_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_iso_har_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_iso_har_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_iso_har_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_iso_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_iso_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_iso_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_iso_tti_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_iso_tti_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_iso_tti_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_tti_bond_ari_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_tti_bond_ari_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_tti_bond_ari_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_tti_bond_har_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_tti_bond_har_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_tti_bond_har_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_tti_bond_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_tti_bond_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_tti_bond_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_tti_thomsen_ari_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_tti_thomsen_ari_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_tti_thomsen_ari_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_tti_thomsen_har_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_tti_thomsen_har_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_tti_thomsen_har_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_tti_thomsen_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_tti_thomsen_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_tti_thomsen_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_vti_ari_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_vti_ari_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_vti_ari_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_vti_har_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_vti_har_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_vti_har_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_grid_vti_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_grid_vti_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_grid_vti_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_import_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_import_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_import_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_import_loc_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_import_loc_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_import_loc_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_import_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_import_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_import_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_import_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_import_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_import_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_cij_ari_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_cij_ari_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_cij_ari_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_cij_har_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_cij_har_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_cij_har_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_cij_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_cij_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_cij_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_iso_ari_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_iso_ari_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_iso_ari_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_iso_har_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_iso_har_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_iso_har_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_iso_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_iso_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_iso_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_iso_tti_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_iso_tti_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_iso_tti_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_tti_bond_ari_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_tti_bond_ari_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_tti_bond_ari_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_tti_bond_har_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_tti_bond_har_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_tti_bond_har_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_tti_bond_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_tti_bond_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_tti_bond_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_tti_thomsen_ari_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_tti_thomsen_ari_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_tti_thomsen_ari_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_tti_thomsen_har_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_tti_thomsen_har_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_tti_thomsen_har_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_tti_thomsen_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_tti_thomsen_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_tti_thomsen_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_vti_ari_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_vti_ari_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_vti_ari_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_vti_har_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_vti_har_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_vti_har_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_vti_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_vti_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_vti_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_aniso_layer_vti_tti_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_aniso_layer_vti_tti_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_aniso_layer_vti_tti_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_code_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_code_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_code_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_code_loc_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_code_loc_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_code_loc_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_code_loc_ablexp_discrete_force
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_code_loc_ablexp_discrete_force`  
+Candidate: `benchmark/gpu_baseline/p2_vti_code_loc_ablexp_discrete_force`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2fd.line_x_1.no0.Txx.sac', 'event_p2fd.line_x_1.no0.Txz.sac', 'event_p2fd.line_x_1.no0.Tzz.sac', 'event_p2fd.line_x_1.no0.Vx.sac', 'event_p2fd.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_code_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_code_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_code_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_code_loc_cfspml_analytic_force
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_code_loc_cfspml_analytic_force`  
+Candidate: `benchmark/gpu_baseline/p2_vti_code_loc_cfspml_analytic_force`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2f.line_x_1.no0.Txx.sac', 'event_p2f.line_x_1.no0.Txz.sac', 'event_p2f.line_x_1.no0.Tzz.sac', 'event_p2f.line_x_1.no0.Vx.sac', 'event_p2f.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_code_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_code_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_code_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_cij_ari_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_cij_ari_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_cij_ari_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_cij_har_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_cij_har_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_cij_har_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_cij_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_cij_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_cij_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_prem_ari_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_prem_ari_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_prem_ari_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_prem_har_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_prem_har_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_prem_har_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_prem_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_prem_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_prem_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_thomsen_ari_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_thomsen_ari_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_thomsen_ari_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_thomsen_har_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_thomsen_har_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_thomsen_har_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_grid_thomsen_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_grid_thomsen_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_grid_thomsen_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_import_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_import_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_import_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_import_loc_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_import_loc_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_import_loc_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_import_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_import_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_import_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_import_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_import_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_import_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_cij_ari_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_cij_ari_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_cij_ari_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_cij_har_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_cij_har_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_cij_har_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_cij_loc_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_cij_loc_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_cij_loc_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_prem_ari_cfspml_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_prem_ari_cfspml_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_prem_ari_cfspml_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_prem_har_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_prem_har_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_prem_har_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_prem_loc_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_prem_loc_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_prem_loc_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_thomsen_ari_ablexp_discrete
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_thomsen_ari_ablexp_discrete`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_thomsen_ari_ablexp_discrete`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2d.line_x_1.no0.Txx.sac', 'event_p2d.line_x_1.no0.Txz.sac', 'event_p2d.line_x_1.no0.Tzz.sac', 'event_p2d.line_x_1.no0.Vx.sac', 'event_p2d.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_thomsen_har_cfspml_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_thomsen_har_cfspml_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_thomsen_har_cfspml_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
+
+## p2_vti_layer_thomsen_loc_ablexp_analytic
+
+Reference: `/data/lihl/code/CGFD2D-elastic/benchmark/output/p2_vti_layer_thomsen_loc_ablexp_analytic`  
+Candidate: `benchmark/gpu_baseline/p2_vti_layer_thomsen_loc_ablexp_analytic`
+
+- Overall: **FAIL**; worst `max_abs/max|ref|` = 0.000000e+00; worst `rel_L2` = 0.000000e+00; structural check (dims/vars/attrs/file sets/SAC headers): FAIL (file set differs: missing=[] extra=['coord_px0_pz0.nc', 'media_px0_pz0.nc', 'metric_px0_pz0.nc', 'volume.nc']; SAC file set differs: missing=[] extra=['event_p2.line_x_1.no0.Txx.sac', 'event_p2.line_x_1.no0.Txz.sac', 'event_p2.line_x_1.no0.Tzz.sac', 'event_p2.line_x_1.no0.Vx.sac', 'event_p2.line_x_1.no0.Vz.sac']); SAC header-difference files: 0
+
+| Component | max_abs/max|ref| | rel_L2 | Result |
+|---|---|---|---|
 

@@ -1,10 +1,8 @@
-"""Generate a multi-layer interface example (port of gen_multi_lay.m).
+"""Generate a multi-layer interface example.
 
-The original MATLAB script built a 3-D random Gaussian surface and used the
-legacy 3-D gdlay interface (which was inconsistent with gdlay_export.m).
-This port keeps the same random-surface construction and layer parameters,
-uses a vertical x-z slice through the centre of the surface, and exports a
-working 2-D .gdlay file via gdlay_export, matching the 2-D C solver format.
+Builds a 3-D random Gaussian surface with fixed layer parameters, takes a
+vertical x-z slice through the centre of the surface, and exports a 2-D
+.gdlay file via gdlay_export for use with the 2-D solver.
 """
 from __future__ import annotations
 
@@ -34,7 +32,7 @@ def build_model(seed=None):
     x1d = np.arange(nx) * dx + x0 - nghost * dx
     y1d = np.arange(ny) * dy + y0 - nghost * dy
 
-    # random Gaussian-filtered surface (same construction as MATLAB)
+    # random Gaussian-filtered surface
     N = (nx, ny)
     F = 10.0
     X, Y = np.meshgrid(np.arange(1, N[0] + 1),

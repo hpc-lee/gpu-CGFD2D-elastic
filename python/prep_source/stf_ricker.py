@@ -1,4 +1,4 @@
-"""Port of stf_ricker.m: Ricker wavelet (MATLAB prep_source convention)."""
+"""Ricker wavelet."""
 import numpy as np
 
 
@@ -9,5 +9,5 @@ def stf_ricker(t, fc, t0):
     return (u ** 2.0 / 4.0 - 0.5) * np.exp(-u ** 2.0 / 4.0) * f0
 
 
-# MATLAB function name was stf_ricker; keep alias for direct translation code.
+# Keep the alternative function name as a compatibility alias.
 fun_ricker = stf_ricker

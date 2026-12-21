@@ -1,11 +1,10 @@
-"""Port of src_export.m: export a point-source model to a .src file.
+"""Export a point-source model to a .src file.
 
-The original MATLAB routine writes the legacy three-dimensional source-file
-layout (x, y, z; force Fx, Fy, Fz; moment tensor Mxx, Myy, Mzz, Myz, Mxz, Mxy
-or strike/dip/rake + mu/D/A).  That layout is reproduced by default.
-
-For the 2D GPU solver's .src reader, pass ``src['dim'] = 2`` to write the
-two-dimensional layout (x, z; force Fx, Fz; moment Mxx, Mzz, Mxz).
+The three-dimensional source-file layout is written by default
+(x, y, z; force Fx, Fy, Fz; moment tensor Mxx, Myy, Mzz, Myz, Mxz, Mxy or
+strike/dip/rake + mu/D/A). For the 2-D solver's .src reader, pass
+``src['dim'] = 2`` to write the two-dimensional layout
+(x, z; force Fx, Fz; moment Mxx, Mzz, Mxz).
 """
 from __future__ import annotations
 
@@ -40,7 +39,7 @@ def _arr_2d(src, key, nsrc, nt):
 
 
 def src_export(fnm_ou, src):
-    """Write source model ``src`` to ``fnm_ou`` (MATLAB src_export port)."""
+    """Write source model ``src`` to ``fnm_ou``."""
     evtnm = str(src["evtnm"])
     nsrc = int(src["number_of_source"])
     stf_discrete = int(src.get("stf_is_discrete", 0))

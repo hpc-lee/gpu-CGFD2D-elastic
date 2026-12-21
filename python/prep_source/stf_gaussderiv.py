@@ -1,4 +1,4 @@
-"""Port of stf_gaussderiv.m: derivative of Gaussian wavelet."""
+"""Derivative of a Gaussian wavelet."""
 import numpy as np
 
 

@@ -1,4 +1,4 @@
-"""Port of md3grd_export.m: write a legacy 3-D grid-media file."""
+"""Write a 3-D grid-media file."""
 from __future__ import annotations
 
 import sys

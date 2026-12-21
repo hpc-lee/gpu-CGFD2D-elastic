@@ -1,4 +1,4 @@
-"""Port of stf_rickerderiv.m: derivative of Ricker wavelet."""
+"""Derivative of a Ricker wavelet."""
 import numpy as np
 
 

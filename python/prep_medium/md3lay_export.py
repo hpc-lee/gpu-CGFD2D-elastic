@@ -1,4 +1,4 @@
-"""Port of md3lay_export.m: write a legacy 3-D layer-media file."""
+"""Write a 3-D layer-media file."""
 from __future__ import annotations
 
 import sys

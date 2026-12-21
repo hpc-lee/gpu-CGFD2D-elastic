@@ -1,4 +1,4 @@
-"""Port of stf_gauss.m: Gaussian wavelet on 0 <= t <= 2*t0."""
+"""Gaussian wavelet on 0 <= t <= 2*t0."""
 import numpy as np
 
 

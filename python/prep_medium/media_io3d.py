@@ -1,11 +1,10 @@
-"""Read/write legacy 3-D structure media files (.md3lay / .md3grd).
+"""Read/write 3-D structure media files (.md3lay / .md3grd).
 
-This is a Python port of md3lay_export.m, md3lay_import.m, md3grd_export.m
-and md3grd_import.m from example/prep_medium.  The 2-D solver used by this
-repository reads the 2-D formats implemented in media_io.py; these helpers
-preserve the full functionality of the legacy 3-D MATLAB scripts.
+The 2-D solver reads the 2-D formats implemented in media_io.py; these
+helpers support the 3-D structure media formats for tools and round-trip
+conversion.
 
-Data model (dict mirroring the MATLAB struct/cell arrays):
+Data model (dict of arrays):
   media_type        : str
   num_of_intfce     : int  (number of interfaces/layers)
   nx, ny            : int  (sampling points along x and y)
@@ -22,7 +21,7 @@ from __future__ import annotations
 
 import numpy as np
 
-# Property names in the exact export order of md3lay_export.m / md3grd_export.m.
+# Property names in export order for 3-D layer/grid media files.
 LAYER_PROPS = {
     "one_component": ["val"],
     "acoustic_isotropic": ["density", "Vp"],

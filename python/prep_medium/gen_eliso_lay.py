@@ -11,7 +11,7 @@ sys.path.insert(0, str(project_root))
 from prep_medium.media_io import write_layer_file
 
 # ----------------------------------------------------------------------
-#-- x sampling (2D slice; original 3D model collapsed to the x-z plane)
+#-- x sampling (2-D slice of the 3-D model collapsed to the x-z plane)
 # ----------------------------------------------------------------------
 nghost = 3
 nx = 126
@@ -21,15 +21,15 @@ Lx = nx * dx
 
 x1d = np.arange(nx) * dx + x0
 
-# y parameters kept only to evaluate the original 3D slice at basin center
+# y parameters used to evaluate the 3-D slice at the basin center
 ny = 106
 dy = 100.0
 y0 = 0.0 - nghost * dy
 Ly = ny * dy
 y1d = np.arange(ny) * dy + y0
 
-basin_x0 = x1d[49]   # MATLAB x1d(50)
-basin_y0 = y1d[52]   # MATLAB y1d(53)
+basin_x0 = x1d[49]   # basin center index in x
+basin_y0 = y1d[52]   # basin center index in y
 basin_e0 = 0.0
 basin_r0 = 15 * dx
 

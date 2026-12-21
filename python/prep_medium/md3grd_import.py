@@ -1,4 +1,4 @@
-"""Port of md3grd_import.m: read a legacy 3-D grid-media file."""
+"""Read a 3-D grid-media file."""
 from __future__ import annotations
 
 import sys

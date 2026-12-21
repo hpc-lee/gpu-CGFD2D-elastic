@@ -1,4 +1,4 @@
-"""Port of gdlay_import.m: read a 2-D interface .gdlay file."""
+"""Read a 2-D interface .gdlay file."""
 from __future__ import annotations
 
 import numpy as np

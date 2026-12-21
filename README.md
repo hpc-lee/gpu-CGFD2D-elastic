@@ -1,92 +1,153 @@
 # gpu-CGFD2D-elastic
 
-CUDA-accelerated 2D curvilinear-grid finite-difference wave-propagation
-solver with Python setup/analysis tools.
+`gpu-CGFD2D-elastic` is a CUDA-accelerated solver for 2D elastic/acoustic
+wave propagation on Cartesian or curvilinear finite-difference grids. The
+repository contains the C/CUDA solver core (`src/`), Python tools for
+preprocessing, SAC handling, and post-processing (`python/`), benchmark
+configurations, precomputed reference outputs, and validation utilities.
 
-- CUDA solver sources: `src/` (unchanged in the Task 2 migration and Task 3
-  phase-2 reference generation; no edits to `.cu/.cuh/.c/.cpp`).
-- Python port of all 49 original MATLAB scripts: `python/` (see
-  `python/README.md` for the MATLAB-to-Python mapping and tests).
-- GPU baselines (`benchmark/gpu_baseline/`):
-  - Phase 1 `b01`-`b09` (`elastic_iso`, task-2 baseline);
-  - Phase 2 `p2_*` (93 reference cases for `acoustic_iso`, `elastic_vti`,
-    `elastic_aniso`, generated serially with the unchanged original CUDA
-    solver).
-- Configs and inputs: `benchmark/cases/` and `benchmark/assets/` (including
-  `benchmark/assets/phase2/`).
-- Reports/tools: see `benchmark/README.md`; task-2 CPU-vs-GPU comparison is
-  in `benchmark/COMPARISON.md` and `benchmark/ALIGNED_DIAGNOSTIC.md`. The
-  refactored GPU solver's phase-1 + phase-2 accuracy report is in
-  `/data/lihl/code/cgfd2d-cuda/benchmark/COMPARISON.md`.
+## Features
+
+- First-order velocity-stress formulation using a DRP/MacCormack 4-stage RK
+  scheme on curvilinear grids, executed on CUDA devices.
+- Cartesian and imported curvilinear grids; metric calculation or import.
+- Boundaries: CFSPML, ABLEXP, and free surface (`free: "timg"` on the top
+  boundary).
+- Media types: `acoustic_iso`, `elastic_iso`, `elastic_vti`,
+  `elastic_aniso` (including TTI Bond rotation).
+- Media input methods: code-generated, NetCDF import, layer (`.md2lay`),
+  and grid (`.md2grd`) files.
+- Equivalent-medium methods for layer/grid media: `loc`, `har`, `ari`, and
+  `tti` where supported.
+- Sources: analytic wavelets (Ricker, Ricker derivative, Gaussian, Gaussian
+  derivative) and discrete source time functions, with force and moment
+  mechanisms.
+- Python tools: grid/media/source/station preprocessing, SAC utilities,
+  NetCDF gather/plot helpers, and unit tests.
+- Outputs: NetCDF coordinates/metric/media/snapshots and SAC station/line
+  seismograms.
 
 ## Build
+
+Build the CUDA solver with `make` (CUDA toolkit and NetCDF paths can be
+overridden for your environment):
 
 ```bash
 make SMCODE=sm_86 CUDAHOME=/usr/local/cuda-11.8 \
      NETCDF=/data/apps/NetCDF/disable-netcdf-4.8.1 GNUHOME=/usr GNU=/usr
 ```
 
-## Run benchmark cases
+This produces the GPU solver binary `./main`.
 
-Run one case:
+Python requirements for the tools: Python >= 3.10 with `numpy`, `netCDF4`,
+`matplotlib`, `scipy` (saving `.mat` files), and `Pillow` (snapshot GIFs).
+
+## Quick start
+
+Run a benchmark configuration with the GPU solver:
 
 ```bash
 mkdir -p benchmark/gpu_baseline/<case>
 ./main benchmark/cases/<case>/config.json 0
 ```
 
-Run all phase-1 baselines serially:
+For example, to run b01:
 
 ```bash
-python3 benchmark/run_gpu_baselines.py
+mkdir -p benchmark/gpu_baseline/b01_cart_cfspml_analytic_code
+./main benchmark/cases/b01_cart_cfspml_analytic_code/config.json 0
 ```
 
-Run all 93 phase-2 media reference cases serially:
+The output directory and exported files are specified by the JSON
+configuration (`output_dir`, `grid_export_dir`, `media_export_dir`).
 
-```bash
-python3 benchmark/run_phase2_gpu_baselines.py
-```
-
-Regenerate phase-2 configs in both repositories:
-
-```bash
-python3 benchmark/generate_phase2_cases.py
-```
-
-## Phase-2 media reference verification
-
-93 new reference cases were run serially with the original CUDA binary
-(`main`) and stored under `benchmark/gpu_baseline/p2_*`:
-
-- `acoustic_iso`: 22 cases
-- `elastic_vti`: 28 cases
-- `elastic_aniso`: 43 cases
-
-Coverage includes code, NetCDF import, layer/grid media formats, `loc`/`har`/
-`ari`/supported TTI equivalent methods, CFSPML/ABLEXP boundaries, and
-analytic/discrete/force sources. Full coverage metadata is in
-`benchmark/cases_phase2_manifest.json` and `benchmark/README.md`.
-
-The refactored solver in `/data/lihl/code/cgfd2d-cuda` passed all 93 cases
-(plus the 9 phase-1 cases) under FP32 unified criteria (target 5e-5, limit
-1e-4); per-medium worst errors:
-
-| Medium | Cases | Worst max_abs/max|ref| | Worst rel_L2 | Failed |
-|---|---|---|---|---|
-| acoustic_iso | 22 | 4.124528e-06 | 1.650663e-06 | 0 |
-| elastic_vti | 28 | 6.740574e-06 | 3.859172e-06 | 0 |
-| elastic_aniso | 43 | 6.277926e-06 | 3.596506e-06 | 0 |
-
-Features not supported by original CUDA (not added): viscoelastic media
-(Graves/GMB kernels absent), non-elastic-isotropic snapshot strain
-(acoustic `Eii` stub; VTI/aniso not implemented), direct anisotropic media
-with `tti` method (TODO no-op), `elastic_vti` with `tti`, anisotropic grid
-VTI+`tti` (mis-dispatch segfaults in original binary), and binary media input
-`binfile` (outside benchmark scope). See `benchmark/README.md` for details.
-
-## Python tests
+Run Python utility tests:
 
 ```bash
 cd python
 MPLBACKEND=Agg python3 -m unittest discover -s tests -v
 ```
+
+## Configuration overview
+
+The solver reads JSON configurations. Keys beginning with `#` are ignored as
+comments. Main configuration blocks include:
+
+- **Time**: `size_of_time_step`, `number_of_time_steps`,
+  `time_window_length`, `time_start`, `check_stability`.
+- **Grid/metric**: `grid_generation_method` (`cartesian` with `origin` and
+  `inteval`, or `import`), `metric_calculation_method`, export flags and
+  directories.
+- **Boundaries**: `boundary_x_left`, `boundary_x_right`,
+  `boundary_z_bottom`, `boundary_z_top` with `cfspml`, `ablexp`, or `free`.
+- **Medium**: `medium.type`, `medium.input_way`, media file/import paths,
+  and `equivalent_medium_method`.
+- **Source/station/output**: `in_source_file`, `in_station_file`,
+  `output_dir`, `receiver_line`, and `snapshot` definitions.
+
+`receiver_line` and `snapshot` `grid_index_start` values use the GPU solver's
+1-based grid-index convention; `cgfd2d`-based Python configurations convert
+them to 0-based indices internally.
+
+## Input and output formats
+
+### Inputs
+
+- **Source `.src`**: event name, number of sources, source-time-function
+  mode (`0` analytic or `1` discrete), component/mechanism type, coordinate/
+  depth flags, source positions, wavelet/coeffs or discrete samples, and
+  force/moment values.
+- **Station list**: number of stations followed by
+  `name is_coord is_depth x z` entries.
+- **Layer media `.md2lay`**: media type name, interface count, and
+  per-interface point data (`x elevation prop prop_grad prop_pow ...`).
+- **Grid media `.md2grd`**: media type name, layer count, vertical counts,
+  `NX MINX DX`, and per-surface grid rows with `elevation` and properties.
+- **NetCDF/coordinates**: `coord_px0_pz0.nc`, `metric_px0_pz0.nc`, and
+  `media_px0_pz0.nc` for import modes; an imported topographic grid example
+  is under `example/grid_import/`.
+
+### Outputs
+
+- NetCDF coordinate/metric/media files (`coord_px0_pz0.nc`,
+  `metric_px0_pz0.nc`, `media_px0_pz0.nc`) when export flags are enabled.
+- `<snapshot.name>.nc` with dimensions `(time, k, i)`, variable `time`, and
+  requested velocity/stress/strain variables.
+- SAC station and line files `<evt>.<station>.<component>.sac` and
+  `<evt>.<line>.no<record>.<component>.sac`.
+
+## Python tools
+
+Python preprocessing, post-processing, SAC, and plotting utilities are under
+`python/`; see `python/README.md` for directory layout, usage examples, data
+formats, and grid-generation notes.
+
+## Benchmarks and validation
+
+Benchmark configurations, assets, precomputed reference outputs, and
+scripts are under `benchmark/`; see `benchmark/README.md`. The repository
+contains 9 elastic isotropic `b01`-`b09` cases and 93 media `p2_*` cases
+covering `acoustic_iso`, `elastic_vti`, and `elastic_aniso`.
+Reference outputs are stored in `benchmark/gpu_baseline/`.
+
+Comparison tools:
+
+```bash
+python3 tests/compare_baselines.py --all \
+    --ref-root /path/to/reference_output \
+    --new-root benchmark/gpu_baseline \
+    --report benchmark/COMPARISON.md
+```
+
+The comparison reports per-component `max_abs / max|ref|` and relative L2
+`||err||_2 / ||ref||_2` with target `<= 5e-5` and upper limit `<= 1e-4`.
+A time-aligned diagnostic for SAC traces is available in
+`tests/compare_time_aligned.py`.
+
+## Supported/unsupported scope
+
+Unsupported media/features in this solver: `elastic_viscoelastic_iso`
+attenuation (Graves/GMB kernels are not implemented), non-elastic-isotropic
+snapshot strain, direct anisotropic layer/grid inputs with `tti`, `elastic_vti`
+with `tti`, the grid VTI + `tti` combination for anisotropic media, and
+binary media input `binfile`.

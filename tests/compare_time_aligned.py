@@ -1,13 +1,12 @@
 #!/usr/bin/env python3
-"""Diagnostic: compare GPU SAC traces against CPU baseline after removing the
-GPU driver's two-sample output latency.
+"""Diagnostic: compare GPU SAC traces against reference outputs after
+two-sample alignment.
 
-The original CUDA driver samples w_end before the RK update and swaps
-w_pre/w_end at the end of each time step, so GPU sample index i (i >= 2)
-corresponds to CPU sample index i-2.  This script quantifies the remaining
-difference after that 2-sample alignment.  It is diagnostic only; the
-official GPU-vs-CPU comparison is in benchmark/COMPARISON.md and uses raw
-sample alignment as required by the unified FP32 error criteria.
+The precomputed reference outputs use pre-update sampling, so candidate GPU
+sample index i (i >= 2) corresponds to reference sample index i-2. This
+script reports the remaining difference after that two-sample alignment. It
+is diagnostic only; the full comparison in benchmark/COMPARISON.md uses
+direct sample alignment and the configured FP32 error criteria.
 """
 from __future__ import annotations
 
@@ -33,14 +32,13 @@ def read_trace(path):
 def main():
     ref_root = "/data/lihl/code/CGFD2D-elastic/benchmark/output"
     gpu_root = os.path.join(REPO, "benchmark", "gpu_baseline")
-    out_path = os.path.join(REPO, "benchmark", "ALIGNED_DIAGNOSTIC.md")
     lines = [
-        "# Time-Aligned GPU-vs-CPU Diagnostic (SAC)",
+        "# Time-Aligned GPU-vs-Reference Diagnostic (SAC)",
         "",
-        "Diagnostic only. GPU sample index i is compared with CPU sample "
-        "index i-2 for i >= 2, matching the CUDA driver's pre-RK sampling "
-        "and w_pre/w_end swap order. The official comparison in "
-        "`COMPARISON.md` uses raw sample alignment.",
+        "Diagnostic only. Candidate GPU sample index i is compared with "
+        "reference sample index i-2 for i >= 2, accounting for the reference "
+        "outputs' pre-update sampling convention. The full comparison in "
+        "`benchmark/COMPARISON.md` uses direct sample alignment.",
         "",
         "| Case | Group/component | max_abs/max|ref| | rel_L2 |",
         "|---|---|---|---|",
@@ -84,9 +82,7 @@ def main():
                 lines.append(
                     f"| {case} | {grp}/{c} | {m:.6e} | {l2:.6e} |"
                 )
-    with open(out_path, "w", encoding="utf-8") as f:
-        f.write("\n".join(lines) + "\n")
-    print("wrote", out_path)
+    print("\n".join(lines))
 
 
 if __name__ == "__main__":

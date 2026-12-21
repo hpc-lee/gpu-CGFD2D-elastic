@@ -1,4 +1,4 @@
-"""Port of plot_md3lay.m: plot elevations and a property of a .md3lay model."""
+"""Plot elevations and a property of a .md3lay model."""
 from __future__ import annotations
 
 import sys

@@ -1,4 +1,4 @@
-"""Port of example/prep_station/prep_station.m: write a station.list file."""
+"""Write a station.list file."""
 from __future__ import annotations
 
 

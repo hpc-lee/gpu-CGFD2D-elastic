@@ -1,4 +1,4 @@
-"""Port of show_md3lay.m: display elevations and Vp of a .md3lay model."""
+"""Display elevations and Vp of a .md3lay model."""
 from __future__ import annotations
 
 import sys

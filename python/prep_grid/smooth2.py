@@ -1,15 +1,15 @@
-"""Port of smooth2.m: running-mean 2-D smoothing with skewed ends."""
+"""Running-mean 2-D smoothing with skewed ends."""
 from __future__ import annotations
 
 import numpy as np
 
 
 def smooth2(matrixIn, Nr, Nc=None):
-    """Port of smooth2.m.
+    """Smooth a 2-D matrix with a running mean.
 
     ``matrixIn`` is smoothed with a running mean of 2*Nr+1 points along the
     row dimension and 2*Nc+1 points along the column dimension (Nc defaults
-    to Nr).  One-sided means are used near the boundaries.
+    to Nr). One-sided means are used near the boundaries.
     """
     matrixIn = np.asarray(matrixIn, dtype=float)
     if matrixIn.ndim != 2:
@@ -27,7 +27,7 @@ def smooth2(matrixIn, Nr, Nc=None):
         if dim == 1:
             matrixIn = out.T
             out = matrixIn.copy()
-        # Original MATLAB logic transposes before processing dim==2.
+        # Transpose before processing the second dimension.
         if dim == 1:
             cur_in = matrixIn
         else:
@@ -39,9 +39,8 @@ def smooth2(matrixIn, Nr, Nc=None):
         vectorOut = np.zeros(col)
         matrixOut = np.zeros((row, col))
         temp = np.zeros((2 * n + 1, col - 2 * n))
-        # Temp row n (0-based) is the column-wise middle part of each row;
-        # in MATLAB this assignment occurs once per matrix, then temp rows
-        # are replaced inside the row loop.  Recreate row loop faithfully.
+        # Temp row n (0-based) holds the column-wise middle part of each
+        # row; temp rows are updated inside the row loop below.
         for i in range(row):
             vectorIn = cur_in[i, :]
             for j in range(1, n + 1):

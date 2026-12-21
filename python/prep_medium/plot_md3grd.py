@@ -1,4 +1,4 @@
-"""Port of plot_md3grd.m: plot slices/layers of a legacy .md3grd model."""
+"""Plot slices/layers of a .md3grd model."""
 from __future__ import annotations
 
 import sys

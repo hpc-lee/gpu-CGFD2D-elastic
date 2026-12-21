@@ -4,7 +4,7 @@ import numpy as np
 def rqhd(headin: str, *args):
     """Read Seismic Handler (SH) header variables from <headin>.QHD.
 
-    Usage mirrors MATLAB rqhd(headin, name1, occurrence1, ...).
+    Usage: rqhd(headin, name1, occurrence1, ...).
     occurrence > 0 returns that single occurrence; 0 returns all occurrences.
     """
     if len(args) < 2 or len(args) % 2 != 0:
@@ -43,7 +43,7 @@ def rqhd(headin: str, *args):
         def _value_at(p):
             tilde = g.find('~', p)
             e2 = tilde if tilde >= 0 else len(g)
-            # MATLAB: location + length(header) + 1 : e2 (1-based inclusive)
+            # location + length(header) + 1 : e2 (1-based inclusive)
             seg = g[p + len(header) + 1:e2]
             return seg.strip()
 

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-"""Run all phase-2 media reference cases serially with the original CUDA
-solver into benchmark/gpu_baseline/."""
+"""Run all media cases serially with the GPU solver into
+benchmark/gpu_baseline/."""
 from __future__ import annotations
 
 import os

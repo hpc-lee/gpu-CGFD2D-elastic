@@ -10,7 +10,7 @@ Acceptance target: both <= 5e-5; acceptance upper limit: both <= 1e-4.
 Usage:
     python tests/compare_baselines.py REF_DIR NEW_DIR
     python tests/compare_baselines.py --all \
-        --ref-root /data/lihl/code/CGFD2D-elastic/benchmark/output \
+        --ref-root /path/to/reference_output \
         --new-root benchmark/output --report benchmark/COMPARISON.md
 """
 
@@ -343,7 +343,7 @@ def _fmt(val: float) -> str:
 def write_markdown_report(results, path: str, ref_root: str, new_root: str,
                           target: float, limit: float) -> None:
     lines = []
-    lines.append("# GPU Baseline vs CPU Baseline Numerical Comparison")
+    lines.append("# GPU Outputs vs Reference Solution Numerical Comparison")
     lines.append("")
     lines.append(
         f"- Generated: {datetime.now(timezone.utc).strftime('%Y-%m-%d %H:%M:%S UTC')}"
@@ -460,7 +460,7 @@ def main(argv=None) -> int:
     parser.add_argument("ref_dir", nargs="?")
     parser.add_argument("new_dir", nargs="?")
     parser.add_argument("--all", action="store_true",
-                        help="Compare all 9 baseline cases in one run")
+                        help="Compare all benchmark cases in one run")
     parser.add_argument(
         "--ref-root",
         default="/data/lihl/code/CGFD2D-elastic/benchmark/output",

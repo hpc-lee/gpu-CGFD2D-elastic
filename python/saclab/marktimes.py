@@ -8,10 +8,10 @@ from saclab.lh import lh
 def marktimes(infile: SacFile, model: str, phases, varargin2=0):
     """Place travel times of phases into SAC header using TTBox.
 
-    The original MATLAB utility depends on external TTBox functions/data
-    (mkreadnd, mkttime and *.nd velocity models) which are not part of this
-    repository.  Provide a `ttbox` Python module with compatible
-    `mkreadnd`/`mkttime` if this function is needed.
+    This utility depends on external TTBox functions/data (mkreadnd,
+    mkttime and *.nd velocity models) which are not part of this repository.
+    Provide a `ttbox` Python module with compatible `mkreadnd`/`mkttime` if
+    this function is needed.
     """
     if not isinstance(infile, SacFile):
         raise TypeError('Specified variable is not in SAC format')
@@ -21,7 +21,7 @@ def marktimes(infile: SacFile, model: str, phases, varargin2=0):
         raise RuntimeError(
             'marktimes requires the external TTBox package/data '
             '(mkreadnd, mkttime, prem/iasp91/ak135/jb .nd models), '
-            'which is not included in CGFD2D-elastic') from exc
+            'which is not included in this repository') from exc
 
     dist, depth, o = lh(infile, 'GCARC', 'EVDP', 'O')
     model_l = model.lower()

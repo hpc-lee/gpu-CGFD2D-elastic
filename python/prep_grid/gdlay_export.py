@@ -1,4 +1,4 @@
-"""Port of gdlay_export.m: export 2-D interface geometry to a .gdlay file."""
+"""Export 2-D interface geometry to a .gdlay file."""
 from __future__ import annotations
 
 import numpy as np

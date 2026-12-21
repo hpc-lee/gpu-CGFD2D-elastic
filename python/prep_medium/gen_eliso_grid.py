@@ -20,7 +20,7 @@ x0 = 0.0 - nghost * dx
 Lx = nx * dx
 x1d = np.arange(nx) * dx + x0
 
-# original 3D model evaluated on y=0 slice (cos(0)=1)
+# 3-D model evaluated on the y=0 slice (cos(0)=1)
 y_slice = 0.0
 ny = 106
 dy = 100.0

@@ -1,4 +1,4 @@
-"""Port of mfiles/addmypath.m: add the Python utility modules to sys.path."""
+"""Add the Python utility modules to sys.path."""
 from __future__ import annotations
 
 import sys

@@ -1,4 +1,4 @@
-"""Port of plot_gdlay.m: plot .gdlay interfaces and interpolated grid slices."""
+"""Plot .gdlay interfaces and interpolated grid slices."""
 from __future__ import annotations
 
 import sys

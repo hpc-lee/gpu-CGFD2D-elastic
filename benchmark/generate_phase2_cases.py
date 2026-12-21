@@ -1,14 +1,15 @@
 #!/usr/bin/env python3
-"""Generate GPU phase-2 media benchmark configs (tasks 3 extension).
+"""Generate media benchmark configs for the GPU and Python+CUDA solver
+repositories.
 
 Writes identical physical cases to:
   - /data/lihl/code/gpu-CGFD2D-elastic/benchmark/cases/<name>/config.json
     (reference outputs go to benchmark/gpu_baseline/<name>)
   - /data/lihl/code/cgfd2d-cuda/benchmark/cases/<name>/config.json
-    (refactored outputs go to benchmark/output/<name>)
+    (candidate outputs go to benchmark/output/<name>)
 
-Only features implemented by the original CUDA solver are included; unsupported
-original combinations are documented in REFACTOR_PLAN.md / README.
+Only combinations supported by the GPU solver are included; unsupported
+combinations are documented in the benchmark README.
 """
 from __future__ import annotations
 
@@ -92,9 +93,8 @@ def make_cfg(mtype, way, method, infile, boundary, source):
     if way == "import":
         d = f"{ASSET}/{infile}"
         cfg["medium"]["import"] = d
-        # Original CUDA main calls md_import with grid_import_dir; keep both
-        # keys so Cartesian grid generation wins while the media directory is
-        # still available to the original solver.
+        # Keep both keys so Cartesian grid generation is selected while the
+        # media import directory is also available to the solver.
         cfg["grid_generation_method"]["import"] = d
     elif way == "infile_layer":
         cfg["medium"]["infile_layer"] = f"{ASSET}/{infile}"
@@ -183,8 +183,8 @@ for i, (b, s) in enumerate(COMBOS):
     add("aniso", "elastic_aniso", "import", "import", "loc",
         "aniso_import", b, s)
 
-# Direct anisotropic formats: loc/har/ari only (tti method is a no-op TODO
-# in the original CUDA media code and is not included).
+# Direct anisotropic formats: loc/har/ari only (tti is not supported for
+# these formats).
 idx = 0
 for fmt, infile in [("cij", "aniso_cij"), ("tti_thomsen", "aniso_tti_thomsen"),
                     ("tti_bond", "aniso_tti_bond")]:
@@ -204,7 +204,7 @@ for fmt, infile in [("cij", "aniso_cij"), ("tti_thomsen", "aniso_tti_thomsen"),
 
 # Isotropic / VTI layer inputs converted to anisotropic media:
 # iso supports loc/har/ari/tti; VTI supports loc/har/ari/tti for layer and
-# loc/har/ari for grid (original CUDA grid VTI+tti dispatch is broken).
+# loc/har/ari for grid.
 idx = 0
 for method in ["loc", "har", "ari", "tti"]:
     b, s = COMBOS[idx % 4]
